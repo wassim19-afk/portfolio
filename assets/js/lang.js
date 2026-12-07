@@ -9,6 +9,8 @@
 
 const translations = {
     en: {
+        "nav.recruiter": "Recruiter",
+        "nav.assistant": "Portfolio assistant",
         "nav.chat": "BI Chatbot",
         "hero.role": "BI Developer & Data Analyst",
         "hero.intro": "I build BI solutions and conversational interfaces that make business data easier to explore.",
@@ -120,6 +122,8 @@ const translations = {
     },
 
     fr: {
+        "nav.recruiter": "Recruteur",
+        "nav.assistant": "Assistant portfolio",
         "nav.chat": "Chatbot BI",
         "hero.role": "Développeur BI & Data Analyst",
         "hero.intro": "Je développe des solutions BI et des interfaces conversationnelles pour faciliter l’analyse des données métier.",

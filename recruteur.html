@@ -5,16 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mohamed Wassim Garali — Vue recruteur</title>
   <link rel="stylesheet" href="assets/css/parcours.css">
+  <script src="assets/js/parcours.js" defer></script>
 </head>
 <body>
   <header class="bar frame">
     <a href="index.html">← Accueil</a>
-    <a href="assets/images/cv.pdf" download>Télécharger le CV ↓</a>
+    <nav aria-label="Autres parcours">
+      <a href="technique.html">Portfolio technique</a>
+      <a href="assistant.html">Assistant</a>
+      <button type="button" id="print-profile">Imprimer / PDF</button>
+    </nav>
   </header>
   <main class="frame recruiter">
     <p class="role">Vue recruteur <span>·</span> Nabeul, Tunisie</p>
     <h1>Mohamed Wassim Garali</h1>
-    <p class="summary">Développeur BI & Data Analyst</p>
+    <p class="summary">Développeur BI &amp; Data Analyst</p>
+    <div class="recruiter-actions">
+      <a class="primary-action" href="assets/images/cv.pdf" download>Télécharger le CV ↓</a>
+      <a href="mailto:wassim.garali@gmail.com">Me contacter ↗</a>
+    </div>
     <article class="feature">
       <div>
         <p class="role">B2M IT <span>·</span> Févr.–juin 2026</p>

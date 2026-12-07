@@ -3,72 +3,37 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfolio de Mohamed Wassim Garali, développeur BI et Data Analyst. Découvrez son parcours et son chatbot conversationnel chez B2M IT.">
+  <meta name="description" content="Explorez le portfolio de Mohamed Wassim Garali, développeur BI et Data Analyst.">
   <title>Mohamed Wassim Garali — Portfolio BI & IA</title>
   <link rel="stylesheet" href="assets/css/parcours.css">
   <script src="assets/js/parcours.js" defer></script>
 </head>
-<body>
-  <header class="bar frame">
-    <a class="brand" href="index.html">MW<span>G</span></a>
-    <a href="assets/images/cv.pdf" download> Télécharger le CV <span aria-hidden="true">↓</span></a>
-  </header>
-  <main class="frame">
-    <section class="intro">
-      <div>
-        <p class="role">Développeur BI <span>·</span> Data Analyst</p>
-        <h1>Mohamed<br>Wassim Garali</h1>
-        <p class="summary">Je développe des solutions BI et des interfaces conversationnelles pour interroger les données métier en langage naturel.</p>
-      </div>
-      <img src="assets/images/profile.jpg" alt="Portrait de Mohamed Wassim Garali" width="172" height="200">
-    </section>
-
-    <nav class="paths" aria-label="Explorer le portfolio">
+<body class="welcome">
+  <main class="frame welcome-main">
+    <img class="welcome-portrait" src="assets/images/profile.jpg" alt="" width="76" height="76">
+    <h1>Bienvenue sur mon portfolio</h1>
+    <p class="identity">Mohamed Wassim Garali <span aria-hidden="true">·</span> Développeur BI &amp; Data Analyst</p>
+    <nav class="paths" aria-label="Choisir un parcours">
       <a href="technique.html" class="path">
-        <strong>Profil technique</strong>
-        <span>Projets, compétences et expériences</span>
-        <span class="arrow" aria-hidden="true">↗</span>
+        <span class="path-icon" aria-hidden="true">&lt;/&gt;</span>
+        <strong>Portfolio technique</strong>
+        <span>Projets BI, compétences et expérience chez B2M IT</span>
+        <span class="arrow" aria-hidden="true">›</span>
       </a>
       <a href="recruteur.html" class="path">
+        <span class="path-icon" aria-hidden="true">▤</span>
         <strong>Vue recruteur</strong>
-        <span>Parcours, CV et contact</span>
-        <span class="arrow" aria-hidden="true">↗</span>
+        <span>L’essentiel de mon parcours, mon CV et mes coordonnées</span>
+        <span class="arrow" aria-hidden="true">›</span>
       </a>
-      <button class="path" id="open-guide" type="button" aria-haspopup="dialog">
+      <a href="assistant.html" class="path">
+        <span class="path-icon" aria-hidden="true">✦</span>
         <strong>Assistant portfolio</strong>
-        <span>Pose une question sur mon travail</span>
-        <span class="arrow" aria-hidden="true">↗</span>
-      </button>
+        <span>Explore mes projets et mon parcours en posant une question</span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
     </nav>
-
-    <article class="feature">
-      <div>
-        <p class="role">B2M IT <span>·</span> Projet de fin d’études</p>
-        <h2>Chatbot BI conversationnel</h2>
-        <p>Un assistant pour poser des questions métier en langage naturel, avec un backend FastAPI et des tableaux de bord Power BI pour suivre les indicateurs clés.</p>
-        <a href="technique.html#chatbot">Découvrir le projet <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="exchange" aria-label="Exemple de conversation">
-        <p>Comment les ventes ont-elles évolué ce mois-ci ?</p>
-        <p>Je peux comparer les ventes au mois précédent. Veux-tu une vue d’ensemble ou un détail par société ?</p>
-      </div>
-    </article>
+    <a class="featured-link" href="technique.html#chatbot">Projet à la une · Chatbot BI chez B2M IT <span aria-hidden="true">›</span></a>
   </main>
-  <dialog id="guide" aria-labelledby="guide-title">
-    <header class="dialog-heading">
-      <div><h2 id="guide-title">Assistant portfolio</h2><p>Réponses préparées à partir de mon parcours.</p></div>
-      <form method="dialog"><button aria-label="Fermer">×</button></form>
-    </header>
-    <div class="suggestions">
-      <button type="button" data-question="B2M IT">Projet B2M IT</button>
-      <button type="button" data-question="Compétences">Compétences</button>
-      <button type="button" data-question="Autres expériences">Autres expériences</button>
-    </div>
-    <div class="transcript" role="log" aria-label="Conversation" aria-live="polite"></div>
-    <form id="question-form" class="question-form">
-      <label for="question">Ta question</label>
-      <div><input id="question" required maxlength="250" placeholder="Quel était ton rôle chez B2M IT ?"><button type="submit">Envoyer</button></div>
-    </form>
-  </dialog>
 </body>
 </html>
