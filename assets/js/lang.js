@@ -9,6 +9,17 @@
 
 const translations = {
     en: {
+        "nav.chat": "BI Chatbot",
+        "hero.role": "BI Developer & Data Analyst",
+        "hero.intro": "I build BI solutions and conversational interfaces that make business data easier to explore.",
+        "hero.chat": "Explore the B2M IT chatbot",
+        "chat.label": "B2M IT · Final-year project · Feb–Jun 2026",
+        "chat.title": "Conversational BI chatbot",
+        "chat.mission": "During my BI and AI internship, I developed a chatbot to query business data in natural language. I built the FastAPI backend, worked with Streamlit and Power Apps for the interface, and created KPI dashboards in Power BI.",
+        "chat.gallery": "View Power BI screenshots",
+        "chat.sample": "Illustrative conversation",
+        "chat.question": "How did sales change this month?",
+        "chat.answer": "I can compare sales with the previous month. Would you like a company-wide overview or a breakdown by company?",
         // Navbar
         "nav.about": "About",
         "nav.skills": "Skills",
@@ -109,6 +120,17 @@ const translations = {
     },
 
     fr: {
+        "nav.chat": "Chatbot BI",
+        "hero.role": "Développeur BI & Data Analyst",
+        "hero.intro": "Je développe des solutions BI et des interfaces conversationnelles pour faciliter l’analyse des données métier.",
+        "hero.chat": "Découvrir le chatbot B2M IT",
+        "chat.label": "B2M IT · Projet de fin d’études · Févr.–juin 2026",
+        "chat.title": "Chatbot BI conversationnel",
+        "chat.mission": "Lors de mon stage en BI et IA, j’ai développé un chatbot pour interroger les données métier en langage naturel. J’ai créé le backend avec FastAPI, travaillé sur l’interface avec Streamlit et Power Apps, et réalisé des tableaux de bord de suivi des KPI dans Power BI.",
+        "chat.gallery": "Voir les captures Power BI",
+        "chat.sample": "Exemple de conversation",
+        "chat.question": "Comment les ventes ont-elles évolué ce mois-ci ?",
+        "chat.answer": "Je peux comparer les ventes au mois précédent. Veux-tu une vue d’ensemble ou un détail par société ?",
         // Navbar
         "nav.about": "À propos",
         "nav.skills": "Compétences",
@@ -215,7 +237,7 @@ window.translations = translations;
 // STATE
 // ============================================
 
-let currentLang = localStorage.getItem('portfolio-lang') || 'en';
+let currentLang = localStorage.getItem('portfolio-lang') || 'fr';
 
 // ============================================
 // FUNCTIONS

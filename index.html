@@ -1,563 +1,74 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Mohamed Wassim Garali - BI & Data Analyst Portfolio">
-    <meta name="keywords" content="BI, Data Analyst, Power BI, ETL, Python, SQL, Wassim Garali">
-    <title>Mohamed Wassim Garali | BI & Data Analyst</title>
-    
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    
-    <!-- CSS Files -->
-    <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="stylesheet" href="assets/css/animations.css">
-    <link rel="stylesheet" href="assets/css/responsive.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio de Mohamed Wassim Garali, développeur BI et Data Analyst. Découvrez son parcours et son chatbot conversationnel chez B2M IT.">
+  <title>Mohamed Wassim Garali — Portfolio BI & IA</title>
+  <link rel="stylesheet" href="assets/css/parcours.css">
+  <script src="assets/js/parcours.js" defer></script>
 </head>
 <body>
-    <!-- ==================== NAVBAR ==================== -->
-    <nav class="navbar" id="navbar">
-        <div class="navbar-container">
-            <a href="#hero" class="navbar-logo"> Portfolio</a>
-            
-            <ul class="navbar-menu" id="navbar-menu">
-                <li><a href="#about" class="nav-link" data-i18n="nav.about">About</a></li>
-                <li><a href="#skills" class="nav-link" data-i18n="nav.skills">Skills</a></li>
-                <li><a href="#experience" class="nav-link" data-i18n="nav.experience">Experience</a></li>
-                <li><a href="#projects" class="nav-link" data-i18n="nav.projects">Projects</a></li>
-                <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
-            </ul>
-            
-            <button class="lang-toggle" id="lang-toggle" title="Passer en Français">FR</button>
-            <button class="navbar-toggle" id="navbar-toggle" aria-label="Toggle menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
+  <header class="bar frame">
+    <a class="brand" href="index.html">MW<span>G</span></a>
+    <a href="assets/images/cv.pdf" download> Télécharger le CV <span aria-hidden="true">↓</span></a>
+  </header>
+  <main class="frame">
+    <section class="intro">
+      <div>
+        <p class="role">Développeur BI <span>·</span> Data Analyst</p>
+        <h1>Mohamed<br>Wassim Garali</h1>
+        <p class="summary">Je développe des solutions BI et des interfaces conversationnelles pour interroger les données métier en langage naturel.</p>
+      </div>
+      <img src="assets/images/profile.jpg" alt="Portrait de Mohamed Wassim Garali" width="172" height="200">
+    </section>
+
+    <nav class="paths" aria-label="Explorer le portfolio">
+      <a href="technique.html" class="path">
+        <strong>Profil technique</strong>
+        <span>Projets, compétences et expériences</span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+      <a href="recruteur.html" class="path">
+        <strong>Vue recruteur</strong>
+        <span>Parcours, CV et contact</span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+      <button class="path" id="open-guide" type="button" aria-haspopup="dialog">
+        <strong>Assistant portfolio</strong>
+        <span>Pose une question sur mon travail</span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </button>
     </nav>
 
-    <!-- ==================== HERO SECTION ==================== -->
-    <section class="hero" id="hero">
-        <canvas class="hero-canvas" id="hero-canvas"></canvas>
-        <div class="hero-content">
-            <h1 class="hero-title">Mohamed Wassim Garali</h1>
-            <p class="hero-subtitle">
-                <span class="typing-text" id="typing-text"></span>
-                <span class="typing-cursor">|</span>
-            </p>
-            <p class="hero-tagline" data-i18n="hero.tagline">Turning raw data into strategic decisions.</p>
-            <div class="hero-buttons">
-                <a href="#projects" class="btn btn-primary" data-i18n="hero.btn.projects">View Projects</a>
-                <a href="assets/images/cv.pdf" class="btn btn-secondary" download data-i18n="hero.btn.cv">Download CV</a>
-            </div>
-        </div>
-        <a href="#about" class="scroll-indicator" aria-label="Scroll down">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M7 13l5 5 5-5M7 6l5 5 5-5"/>
-            </svg>
-        </a>
-    </section>
-
-    <!-- ==================== ABOUT SECTION ==================== -->
-    <section class="section about" id="about">
-        <div class="container">
-            <h2 class="section-title reveal" data-i18n="about.title">About Me</h2>
-            <div class="about-content">
-                <div class="about-image reveal">
-                    <div class="image-frame">
-                        <img src="assets/images/profile.jpg" alt="Mohamed Wassim Garali" class="profile-img">
-                    </div>
-                </div>
-                <div class="about-text reveal">
-                    <p class="about-bio" data-i18n="about.bio">
-                        I'm a passionate BI & Data Analyst based in Nabeul, Tunisia, specializing in transforming complex data into actionable insights. With expertise in Power BI, ETL pipelines, and data engineering, I help businesses make data-driven decisions through interactive dashboards and automated analytics solutions.
-                    </p>
-                    <div class="about-details">
-                        <div class="detail-item">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-                                <circle cx="12" cy="10" r="3"/>
-                            </svg>
-                            <span data-i18n="about.location">Nabeul, Tunisia</span>
-                        </div>
-                        <div class="detail-item">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
-                                <line x1="16" y1="2" x2="16" y2="6"/>
-                                <line x1="8" y1="2" x2="8" y2="6"/>
-                                <line x1="3" y1="10" x2="21" y2="10"/>
-                            </svg>
-                            <span data-i18n="about.status">Open to opportunities</span>
-                        </div>
-                    </div>
-                    <div class="about-stats">
-                        <div class="stat-item">
-                            <span class="stat-number">2</span>
-                            <span class="stat-label" data-i18n="about.stat.internships">Internships</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-number">3</span>
-                            <span class="stat-label" data-i18n="about.stat.projects">Projects</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-number">5+</span>
-                            <span class="stat-label" data-i18n="about.stat.tools">BI Tools</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-number">3</span>
-                            <span class="stat-label" data-i18n="about.stat.languages">Languages</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== SKILLS SECTION ==================== -->
-    <section class="section skills" id="skills">
-        <div class="container">
-            <h2 class="section-title reveal" data-i18n="skills.title">Technical Skills</h2>
-            <div class="skills-grid">
-                <!-- Business Intelligence -->
-                <div class="skill-category reveal">
-                    <div class="category-header">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <rect x="2" y="3" width="20" height="14" rx="2"/>
-                            <line x1="8" y1="21" x2="16" y2="21"/>
-                            <line x1="12" y1="17" x2="12" y2="21"/>
-                        </svg>
-                        <h3 data-i18n="skills.bi">Business Intelligence</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag" data-tooltip="Interactive dashboards and data visualization">Power BI</span>
-                        <span class="skill-tag" data-tooltip="Data visualization and analytics platform">Tableau</span>
-                        <span class="skill-tag" data-tooltip="Spreadsheet analysis and reporting">Excel</span>
-                        <span class="skill-tag" data-tooltip="Web-based analytics and reporting">Google Data Studio</span>
-                    </div>
-                </div>
-
-                <!-- Data Engineering & ETL -->
-                <div class="skill-category reveal">
-                    <div class="category-header">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
-                        </svg>
-                        <h3 data-i18n="skills.etl">Data Engineering & ETL</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag" data-tooltip="Microsoft ETL tool for data integration">SSIS</span>
-                        <span class="skill-tag" data-tooltip="Online analytical processing services">SSAS</span>
-                        <span class="skill-tag" data-tooltip="Open-source data integration platform">Talend</span>
-                        <span class="skill-tag" data-tooltip="Big data processing framework">PySpark</span>
-                        <span class="skill-tag" data-tooltip="Distributed storage and processing">Hadoop</span>
-                    </div>
-                </div>
-
-                <!-- Development -->
-                <div class="skill-category reveal">
-                    <div class="category-header">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <polyline points="16 18 22 12 16 6"/>
-                            <polyline points="8 6 2 12 8 18"/>
-                        </svg>
-                        <h3 data-i18n="skills.dev">Development</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag" data-tooltip="Data analysis and automation">Python</span>
-                        <span class="skill-tag" data-tooltip="Database querying and management">SQL</span>
-                        <span class="skill-tag" data-tooltip="Modern Python web framework">FastAPI</span>
-                        <span class="skill-tag" data-tooltip="Python app framework for data apps">Streamlit</span>
-                        <span class="skill-tag" data-tooltip="Object-oriented programming">Java</span>
-                        <span class="skill-tag" data-tooltip="Web development scripting">JavaScript</span>
-                    </div>
-                </div>
-
-                <!-- AI & LLM -->
-                <div class="skill-category reveal">
-                    <div class="category-header">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M12 2a2 2 0 0 1 2 2c0 .74-.4 1.39-1 1.73V7h1a7 7 0 0 1 7 7h1a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-1v1a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-1H2a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1h1a7 7 0 0 1 7-7h1V5.73c-.6-.34-1-.99-1-1.73a2 2 0 0 1 2-2z"/>
-                        </svg>
-                        <h3 data-i18n="skills.ai">AI & LLM</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag" data-tooltip="Large Language Model APIs integration">LLM APIs</span>
-                        <span class="skill-tag" data-tooltip="Crafting effective AI prompts">Prompt Engineering</span>
-                        <span class="skill-tag" data-tooltip="Natural language processing">NLP</span>
-                        <span class="skill-tag" data-tooltip="AI-powered conversational interfaces">Chatbot Dev</span>
-                    </div>
-                </div>
-
-                <!-- Databases -->
-                <div class="skill-category reveal">
-                    <div class="category-header">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <ellipse cx="12" cy="5" rx="9" ry="3"/>
-                            <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
-                            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
-                        </svg>
-                        <h3 data-i18n="skills.db">Databases</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag" data-tooltip="Microsoft database management system">SQL Server</span>
-                        <span class="skill-tag" data-tooltip="Open-source relational database">MySQL</span>
-                        <span class="skill-tag" data-tooltip="Modern database development tool">Azure Data Studio</span>
-                    </div>
-                </div>
-
-                <!-- Data Modeling -->
-                <div class="skill-category reveal">
-                    <div class="category-header">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <rect x="3" y="3" width="7" height="7"/>
-                            <rect x="14" y="3" width="7" height="7"/>
-                            <rect x="14" y="14" width="7" height="7"/>
-                            <rect x="3" y="14" width="7" height="7"/>
-                        </svg>
-                        <h3 data-i18n="skills.modeling">Data Modeling</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag" data-tooltip="Centralized data storage architecture">Data Warehouse</span>
-                        <span class="skill-tag" data-tooltip="Dimensional modeling technique">Star Schema</span>
-                    </div>
-                </div>
-
-                <!-- Tools & Methods -->
-                <div class="skill-category reveal">
-                    <div class="category-header">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <circle cx="12" cy="12" r="3"/>
-                            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
-                        </svg>
-                        <h3 data-i18n="skills.tools">Tools & Methods</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag" data-tooltip="Iterative project management methodology">Agile</span>
-                        <span class="skill-tag" data-tooltip="Version control and collaboration">Git/GitHub</span>
-                        <span class="skill-tag" data-tooltip="Open-source ERP and CRM">Odoo CRM</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== EXPERIENCE SECTION ==================== -->
-    <section class="section experience" id="experience">
-        <div class="container">
-            <h2 class="section-title reveal" data-i18n="exp.title">Experience</h2>
-            <div class="timeline">
-                <!-- Experience Card 1 -->
-                <div class="timeline-item reveal">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-date" data-i18n="exp.1.date">02/2026 – 06/2026</div>
-                        <h3 class="timeline-title" data-i18n="exp.1.role">BI & AI Developer Intern</h3>
-                        <p class="timeline-company" data-i18n="exp.1.company">B2M-IT</p>
-                        <ul class="timeline-description">
-                            <li data-i18n="exp.1.desc1">Built a BI chatbot for natural language data analysis</li>
-                            <li data-i18n="exp.1.desc2">Used AI models to automate analytical queries</li>
-                            <li data-i18n="exp.1.desc3">Created Power BI dashboards with multiple business KPIs</li>
-                            <li data-i18n="exp.1.desc4">Built a FastAPI backend with Streamlit + Power Apps interface</li>
-                        </ul>
-                        <div class="experience-media">
-                            <button type="button" class="experience-media-trigger media-modal-trigger" data-media-slug="pfe" data-media-title-key="exp.1.role" data-i18n="experience.media.cta">See PFE captures</button>
-                            <span class="experience-media-note" data-i18n="experience.media.note">Screenshots and demo of the PFE included in this internship</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Experience Card 2 -->
-                <div class="timeline-item reveal">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-date" data-i18n="exp.2.date">07/2025 – 08/2025</div>
-                        <h3 class="timeline-title" data-i18n="exp.2.role">Data Engineering Intern</h3>
-                        <p class="timeline-company" data-i18n="exp.2.company">B2M IT</p>
-                        <ul class="timeline-description">
-                            <li data-i18n="exp.2.desc1">Designed ETL pipelines with SSIS and SQL Server</li>
-                            <li data-i18n="exp.2.desc2">Processed data from multiple sources</li>
-                            <li data-i18n="exp.2.desc3">Structured data for business intelligence use</li>
-                            <li data-i18n="exp.2.desc4">Automated analytical data flows</li>
-                        </ul>
-                        <div class="experience-media">
-                            <button type="button" class="experience-media-trigger media-modal-trigger" data-media-slug="b2m-data-engineering" data-media-title-key="exp.2.role" data-i18n="experience.media.cta">See captures</button>
-                            <span class="experience-media-note" data-i18n="experience.media.note">Screenshots and demo for this experience</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Experience Card 3 -->
-                <div class="timeline-item reveal">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-date" data-i18n="exp.3.date">07/2026 – 08/2026</div>
-                        <h3 class="timeline-title" data-i18n="exp.3.role">Freelance Data Analyst / BI Consultant</h3>
-                        <p class="timeline-company" data-i18n="exp.3.company">Groupe MARMOTECK, CUISINA</p>
-                        <ul class="timeline-description">
-                            <li data-i18n="exp.3.desc1">Collected, cleaned and transformed data from multiple group companies</li>
-                            <li data-i18n="exp.3.desc2">Designed a multi-company data warehouse for centralized analytics</li>
-                            <li data-i18n="exp.3.desc3">Defined and tracked KPI dashboards for merchant performance</li>
-                            <li data-i18n="exp.3.desc4">Compared commercial performance to identify trends and opportunities</li>
-                        </ul>
-                        <div class="experience-media">
-                            <button type="button" class="experience-media-trigger media-modal-trigger" data-media-slug="freelance" data-media-title-key="exp.3.role" data-i18n="experience.media.cta">See freelance captures</button>
-                            <span class="experience-media-note" data-i18n="experience.media.note">Screenshots and demo of the freelance mission</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== PROJECTS SECTION ==================== -->
-    <section class="section projects" id="projects">
-        <div class="container">
-            <h2 class="section-title reveal" data-i18n="projects.title">Projects</h2>
-            <div class="projects-grid">
-                <!-- Project 1 -->
-                <div class="project-card reveal media-modal-trigger" role="button" tabindex="0" data-media-slug="distrisys" data-media-title-key="projects.1.title">
-                    <div class="project-media">
-                        <img src="assets/images/Distrisys-capture-1.png.png" alt="Capture du projet Distrisys" class="project-media-image" loading="lazy">
-                    </div>
-                    <div class="project-icon">
-                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
-                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
-                            <line x1="12" y1="22.08" x2="12" y2="12"/>
-                        </svg>
-                    </div>
-                    <h3 class="project-title" data-i18n="projects.1.title">Projet 1 - Système décisionnel Distrisys</h3>
-                    <p class="project-description" data-i18n="projects.1.desc">Conception d’une solution BI complète basée sur une architecture Data Warehouse multidimensionnelle. Développement des processus ETL avec SSIS, création d’un cube OLAP SSAS et de rapports décisionnels avec SSRS et Excel.</p>
-                    <div class="project-tags">
-                        <span class="project-tag">PySpark</span>
-                        <span class="project-tag">Hadoop</span>
-                        <span class="project-tag">SQL Server</span>
-                        <span class="project-tag">Power BI</span>
-                    </div>
-                    <button type="button" class="project-overlay-btn" data-i18n="projects.btn">View Details</button>
-                </div>
-
-                <!-- Project 2 -->
-                <div class="project-card reveal media-modal-trigger" role="button" tabindex="0" data-media-slug="yellowtaxi" data-media-title-key="projects.2.title">
-                    <div class="project-media project-media-placeholder">
-                        <div class="project-media-placeholder-text">TAXI</div>
-                        <span class="project-media-badge">Project</span>
-                    </div>
-                    <div class="project-icon">
-                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                            <path d="M4 6h16v12H4z"/>
-                            <path d="M4 10h16"/>
-                            <path d="M8 6v12"/>
-                        </svg>
-                    </div>
-                    <h3 class="project-title" data-i18n="projects.2.title">Projet 2 - Analyse des trajets Yellow Taxi à New York</h3>
-                    <p class="project-description" data-i18n="projects.2.desc">Développé une solution BI complète basée sur le dataset des taxis jaunes à New York. Réalisé l'ETL avec Talend Open Studio, la modélisation en étoile et l'analyse des pics, revenus, modes de paiement et zones d'activité.</p>
-                    <div class="project-tags">
-                        <span class="project-tag">Talend</span>
-                        <span class="project-tag">Power BI</span>
-                        <span class="project-tag">Star Schema</span>
-                        <span class="project-tag">ETL</span>
-                    </div>
-                    <button type="button" class="project-overlay-btn" data-i18n="projects.btn">View Details</button>
-                </div>
-
-                <!-- Project 3 -->
-                <div class="project-card reveal media-modal-trigger" role="button" tabindex="0" data-media-slug="bbt" data-media-title-key="projects.3.title">
-                    <div class="project-media project-media-placeholder">
-                        <div class="project-media-placeholder-text">BBT</div>
-                        <span class="project-media-badge">Project</span>
-                    </div>
-                    <div class="project-icon">
-                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                            <rect x="1" y="3" width="15" height="13"/>
-                            <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
-                            <circle cx="5.5" cy="18.5" r="2.5"/>
-                            <circle cx="18.5" cy="18.5" r="2.5"/>
-                        </svg>
-                    </div>
-                    <h3 class="project-title" data-i18n="projects.3.title">Projet 3 - Entrepôt de Données pour BBT</h3>
-                    <p class="project-description" data-i18n="projects.3.desc">Développé un entrepôt de données avancé pour l'entreprise BBT en intégrant des solutions Big Data, une ingestion via PySpark et Hadoop, une modélisation avec SQL Server et une visualisation via Power BI.</p>
-                    <div class="project-tags">
-                        <span class="project-tag">PySpark</span>
-                        <span class="project-tag">Hadoop</span>
-                        <span class="project-tag">SQL Server</span>
-                        <span class="project-tag">Power BI</span>
-                    </div>
-                    <button type="button" class="project-overlay-btn" data-i18n="projects.btn">View Details</button>
-                </div>
-
-                <!-- Project 4 -->
-                <div class="project-card reveal media-modal-trigger" role="button" tabindex="0" data-media-slug="salesetl" data-media-title-key="projects.4.title">
-                    <div class="project-media project-media-placeholder">
-                        <div class="project-media-placeholder-text">ETL</div>
-                        <span class="project-media-badge">Project</span>
-                    </div>
-                    <div class="project-icon">
-                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                            <line x1="12" y1="20" x2="12" y2="10"/>
-                            <line x1="18" y1="20" x2="18" y2="4"/>
-                            <line x1="6" y1="20" x2="6" y2="16"/>
-                        </svg>
-                    </div>
-                    <h3 class="project-title" data-i18n="projects.4.title">Projet 4 - Pipeline ETL et analyse des ventes</h3>
-                    <p class="project-description" data-i18n="projects.4.desc">Développé un pipeline automatisé de traitement de données commerciales avec Python. Mis en place des indicateurs clés comme la valeur panier, le taux de conversion et le taux de réachat pour les tableaux de bord analytiques.</p>
-                    <div class="project-tags">
-                        <span class="project-tag">Python</span>
-                        <span class="project-tag">ETL</span>
-                        <span class="project-tag">Data Viz</span>
-                        <span class="project-tag">Analytics</span>
-                    </div>
-                    <button type="button" class="project-overlay-btn" data-i18n="projects.btn">View Details</button>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <div class="media-modal" id="media-modal" aria-hidden="true">
-        <div class="media-modal-backdrop" data-modal-close></div>
-        <div class="media-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="media-modal-title">
-            <button type="button" class="media-modal-close" data-modal-close aria-label="Close modal">&times;</button>
-            <div class="media-modal-header">
-                <h3 id="media-modal-title"></h3>
-                <p id="media-modal-description"></p>
-            </div>
-            <div class="media-modal-gallery" id="media-modal-gallery"></div>
-            <a class="media-modal-video-link" id="media-modal-video-link" href="#" target="_blank" rel="noopener">View video</a>
-        </div>
+    <article class="feature">
+      <div>
+        <p class="role">B2M IT <span>·</span> Projet de fin d’études</p>
+        <h2>Chatbot BI conversationnel</h2>
+        <p>Un assistant pour poser des questions métier en langage naturel, avec un backend FastAPI et des tableaux de bord Power BI pour suivre les indicateurs clés.</p>
+        <a href="technique.html#chatbot">Découvrir le projet <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="exchange" aria-label="Exemple de conversation">
+        <p>Comment les ventes ont-elles évolué ce mois-ci ?</p>
+        <p>Je peux comparer les ventes au mois précédent. Veux-tu une vue d’ensemble ou un détail par société ?</p>
+      </div>
+    </article>
+  </main>
+  <dialog id="guide" aria-labelledby="guide-title">
+    <header class="dialog-heading">
+      <div><h2 id="guide-title">Assistant portfolio</h2><p>Réponses préparées à partir de mon parcours.</p></div>
+      <form method="dialog"><button aria-label="Fermer">×</button></form>
+    </header>
+    <div class="suggestions">
+      <button type="button" data-question="B2M IT">Projet B2M IT</button>
+      <button type="button" data-question="Compétences">Compétences</button>
+      <button type="button" data-question="Autres expériences">Autres expériences</button>
     </div>
-
-    <!-- ==================== EDUCATION SECTION ==================== -->
-    <section class="section education" id="education">
-        <div class="container">
-            <h2 class="section-title reveal" data-i18n="edu.title">Education</h2>
-            <div class="education-grid">
-                <!-- Education Card 1 -->
-                <div class="education-card reveal">
-                    <div class="education-icon">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
-                            <path d="M6 12v5c3 3 9 3 12 0v-5"/>
-                        </svg>
-                    </div>
-                    <div class="education-content">
-                        <h3 class="education-degree" data-i18n="edu.1.degree">Master's - Information Systems & Knowledge Engineering</h3>
-                        <p class="education-institution" data-i18n="edu.1.school">Faculté des Sciences Économiques et de Gestion de Nabeul</p>
-                        <p class="education-date" data-i18n="edu.1.date">09/2024 – 10/2026</p>
-                    </div>
-                </div>
-
-                <!-- Education Card 2 -->
-                <div class="education-card reveal">
-                    <div class="education-icon">
-                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
-                            <path d="M6 12v5c3 3 9 3 12 0v-5"/>
-                        </svg>
-                    </div>
-                    <div class="education-content">
-                        <h3 class="education-degree" data-i18n="edu.2.degree">Bachelor in IT / DSI</h3>
-                        <p class="education-institution" data-i18n="edu.2.school">Institut Supérieur des Études Technologiques de Kelibia</p>
-                        <p class="education-date" data-i18n="edu.2.date">09/2021 – 07/2024</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== CONTACT SECTION ==================== -->
-    <section class="section contact" id="contact">
-        <div class="container">
-            <h2 class="section-title reveal" data-i18n="contact.title">Get In Touch</h2>
-            <div class="contact-content">
-                <div class="contact-info reveal">
-                    <h3 data-i18n="contact.info.title">Contact Information</h3>
-                    <div class="contact-item">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                            <polyline points="22,6 12,13 2,6"/>
-                        </svg>
-                        <a href="mailto:wassim.garali@gmail.com">wassim.garali@gmail.com</a>
-                    </div>
-                    <div class="contact-item">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-                        </svg>
-                        <a href="tel:+21621140019">+216 21140019</a>
-                    </div>
-                    <div class="contact-item">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-                            <circle cx="12" cy="10" r="3"/>
-                        </svg>
-                        <span>Nabeul, Tunisia</span>
-                    </div>
-                    <div class="contact-item">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
-                            <rect x="2" y="9" width="4" height="12"/>
-                            <circle cx="4" cy="4" r="2"/>
-                        </svg>
-                        <a href="https://linkedin.com/in/mohamed-wassim-garali" target="_blank" rel="noopener">linkedin.com/in/mohamed-wassim-garali</a>
-                    </div>
-                    <div class="social-links">
-                        <a href="https://linkedin.com/in/mohamed-wassim-garali" target="_blank" rel="noopener" aria-label="LinkedIn">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
-                                <rect x="2" y="9" width="4" height="12"/>
-                                <circle cx="4" cy="4" r="2"/>
-                            </svg>
-                        </a>
-                        <a href="mailto:wassim.garali@gmail.com" aria-label="Email">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                                <polyline points="22,6 12,13 2,6"/>
-                            </svg>
-                        </a>
-                    </div>
-                </div>
-                <div class="contact-form reveal">
-                    <h3 data-i18n="contact.form.title">Send a Message</h3>
-                    <form id="contact-form">
-                        <div class="form-group">
-                            <label for="name" data-i18n="contact.form.name">Name</label>
-                            <input type="text" id="name" name="name" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email" data-i18n="contact.form.email">Email</label>
-                            <input type="email" id="email" name="email" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="message" data-i18n="contact.form.message">Message</label>
-                            <textarea id="message" name="message" rows="5" required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary" data-i18n="contact.form.btn">Send Message</button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== FOOTER ==================== -->
-    <footer class="footer">
-        <div class="container">
-            <p data-i18n="footer.text">&copy; 2026 Mohamed Wassim Garali — Built with passion & data</p>
-            <button class="back-to-top" id="back-to-top" aria-label="Back to top">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <polyline points="18 15 12 9 6 15"/>
-                </svg>
-            </button>
-        </div>
-    </footer>
-
-    <!-- JavaScript Files -->
-    <script src="assets/js/particles.js"></script>
-    <script src="assets/js/typing.js"></script>
-    <script src="assets/js/animations.js"></script>
-    <script src="assets/js/lang.js"></script>
-    <script src="assets/js/main.js"></script>
+    <div class="transcript" role="log" aria-label="Conversation" aria-live="polite"></div>
+    <form id="question-form" class="question-form">
+      <label for="question">Ta question</label>
+      <div><input id="question" required maxlength="250" placeholder="Quel était ton rôle chez B2M IT ?"><button type="submit">Envoyer</button></div>
+    </form>
+  </dialog>
 </body>
 </html>

@@ -18,7 +18,9 @@ A professional, visually stunning personal portfolio website for Mohamed Wassim 
 ```
 portfolio-wassim/
 │
-├── index.html                  # Main entry point with all sections
+├── index.html                  # Portfolio home and guided assistant
+├── technique.html              # Full portfolio, projects, and screenshots
+├── recruteur.html              # Recruiter summary and contact
 │
 ├── assets/
 │   ├── css/
@@ -167,7 +169,7 @@ Edit CSS custom properties in `assets/css/style.css`:
 
 Fonts are loaded from Google Fonts. To change fonts:
 
-1. Update the Google Fonts link in `index.html`
+1. Update the Google Fonts link in `technique.html`
 2. Update font variables in `assets/css/style.css`:
 ```css
 :root {
@@ -221,7 +223,7 @@ Replace the placeholder in `assets/images/`:
 The contact form is currently frontend-only. To add backend functionality:
 
 1. Choose a backend service (Formspree, Netlify Forms, EmailJS, etc.)
-2. Update the form action in `index.html`:
+2. Update the form action in `technique.html`:
 ```html
 <form action="YOUR_FORM_ENDPOINT" method="POST">
 ```
