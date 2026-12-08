@@ -115,7 +115,7 @@ Then open your browser and navigate to `http://localhost:8000`
 
 ### 4. Technical Skills Section
 - Categorized skills with icons:
-  - Business Intelligence (Power BI, Tableau, Excel, Google Data Studio)
+  - Business Intelligence (Power BI, Tableau, Excel, Looker Studio)
   - Data Engineering & ETL (SSIS, SSAS, Talend, PySpark, Hadoop)
   - Development (Python, SQL, FastAPI, Streamlit, Java, JavaScript)
   - AI & LLM (LLM APIs, Prompt Engineering, NLP, Chatbot Dev)
