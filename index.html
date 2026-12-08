@@ -3,37 +3,44 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explorez le portfolio de Mohamed Wassim Garali, développeur BI et Data Analyst.">
-  <title>Mohamed Wassim Garali — Portfolio BI & IA</title>
+  <meta name="description" content="Discutez avec le portfolio de Mohamed Wassim Garali et testez une démonstration de chatbot BI inspirée de son PFE chez B2M IT.">
+  <title>Mohamed Wassim Garali — Portfolio conversationnel</title>
   <link rel="stylesheet" href="assets/css/parcours.css">
   <script src="assets/js/parcours.js" defer></script>
 </head>
-<body class="welcome">
-  <main class="frame welcome-main">
-    <img class="welcome-portrait" src="assets/images/profile.jpg" alt="" width="76" height="76">
-    <h1>Bienvenue sur mon portfolio</h1>
-    <p class="identity">Mohamed Wassim Garali <span aria-hidden="true">·</span> Développeur BI &amp; Data Analyst</p>
-    <nav class="paths" aria-label="Choisir un parcours">
-      <a href="technique.html" class="path">
-        <span class="path-icon" aria-hidden="true">&lt;/&gt;</span>
-        <strong>Portfolio technique</strong>
-        <span>Projets BI, compétences et expérience chez B2M IT</span>
-        <span class="arrow" aria-hidden="true">›</span>
-      </a>
-      <a href="recruteur.html" class="path">
-        <span class="path-icon" aria-hidden="true">▤</span>
-        <strong>Vue recruteur</strong>
-        <span>L’essentiel de mon parcours, mon CV et mes coordonnées</span>
-        <span class="arrow" aria-hidden="true">›</span>
-      </a>
-      <a href="assistant.html" class="path">
-        <span class="path-icon" aria-hidden="true">✦</span>
-        <strong>Assistant portfolio</strong>
-        <span>Explore mes projets et mon parcours en posant une question</span>
-        <span class="arrow" aria-hidden="true">›</span>
-      </a>
+<body class="assistant-page">
+  <header class="bar frame">
+    <a class="home-link" href="index.html">Mohamed Wassim Garali</a>
+    <nav aria-label="Autres parcours">
+      <a href="technique.html">Portfolio technique</a>
+      <a href="recruteur.html">Vue recruteur</a>
+      <a href="assets/images/cv.pdf" download>CV ↓</a>
     </nav>
-    <a class="featured-link" href="technique.html#chatbot">Projet à la une · Chatbot BI chez B2M IT <span aria-hidden="true">›</span></a>
+  </header>
+  <main class="frame assistant-main">
+    <div class="assistant-heading">
+      <div>
+        <p class="role">Développeur BI &amp; Data Analyst</p>
+        <h1>Mon portfolio en conversation</h1>
+        <p>Découvre ce que j’ai réalisé chez B2M IT ou teste une analyse BI sur des données fictives.</p>
+      </div>
+      <img src="assets/images/profile.jpg" alt="" width="76" height="76">
+    </div>
+    <section id="guide" class="conversation" aria-label="Assistant portfolio">
+      <div class="transcript" role="log" aria-label="Conversation" aria-live="polite" tabindex="0">
+        <article class="message" data-author="assistant"><strong>Assistant portfolio</strong><p>Bonjour ! Je peux t’expliquer le rôle de Wassim dans son PFE, te montrer ses livrables ou comparer les ventes dans la démo BI.</p></article>
+      </div>
+      <form id="question-form" class="question-form">
+        <div class="suggestions" aria-label="Questions suggérées">
+          <button type="button" data-question="Quel était ton rôle chez B2M IT ?">Projet B2M IT</button>
+          <button type="button" data-question="Compare les ventes de mai et juin">Tester la démo BI</button>
+          <button type="button" data-question="Montre-moi les captures du PFE">Voir les preuves du PFE</button>
+        </div>
+        <label for="question">Ta question</label>
+        <div class="composer"><input id="question" required maxlength="250" placeholder="Quel était ton rôle chez B2M IT ?"><button type="submit">Envoyer</button></div>
+      </form>
+    </section>
+    <p class="assistant-note">Démo indépendante du chatbot de B2M IT. La conversation reste dans cette page.</p>
   </main>
 </body>
 </html>

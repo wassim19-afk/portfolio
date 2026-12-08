@@ -18,10 +18,10 @@ A professional, visually stunning personal portfolio website for Mohamed Wassim 
 ```
 portfolio-wassim/
 │
-├── index.html                  # Portfolio home and navigation
+├── index.html                  # Portfolio conversation and BI demo
 ├── technique.html              # Full portfolio, projects, and screenshots
 ├── recruteur.html              # Recruiter summary and contact
-├── assistant.html              # Guided portfolio conversation
+├── assistant.html              # Redirect to portfolio conversation
 │
 ├── assets/
 │   ├── css/
