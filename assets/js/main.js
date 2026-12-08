@@ -300,7 +300,7 @@ function openMediaModal(trigger) {
             .filter(Boolean);
         description = [company, ...bulletPoints].filter(Boolean).join(' · ');
     } else {
-        title = trigger.dataset.mediaTitle || trigger.closest('[data-media-title]')?.dataset.mediaTitle || '';
+        title = getTitleKey(trigger) || trigger.dataset.mediaTitle || trigger.closest('[data-media-title]')?.dataset.mediaTitle || '';
         description = trigger.dataset.mediaDescription || trigger.closest('[data-media-description]')?.dataset.mediaDescription || '';
     }
 

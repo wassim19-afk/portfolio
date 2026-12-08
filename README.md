@@ -18,7 +18,10 @@ A professional, visually stunning personal portfolio website for Mohamed Wassim 
 ```
 portfolio-wassim/
 │
-├── index.html                  # Main entry point with all sections
+├── index.html                  # Portfolio conversation and BI demo
+├── technique.html              # Full portfolio, projects, and screenshots
+├── recruteur.html              # Recruiter summary and contact
+├── assistant.html              # Redirect to portfolio conversation
 │
 ├── assets/
 │   ├── css/
@@ -112,7 +115,7 @@ Then open your browser and navigate to `http://localhost:8000`
 
 ### 4. Technical Skills Section
 - Categorized skills with icons:
-  - Business Intelligence (Power BI, Tableau, Excel, Google Data Studio)
+  - Business Intelligence (Power BI, Tableau, Excel, Looker Studio)
   - Data Engineering & ETL (SSIS, SSAS, Talend, PySpark, Hadoop)
   - Development (Python, SQL, FastAPI, Streamlit, Java, JavaScript)
   - AI & LLM (LLM APIs, Prompt Engineering, NLP, Chatbot Dev)
@@ -167,7 +170,7 @@ Edit CSS custom properties in `assets/css/style.css`:
 
 Fonts are loaded from Google Fonts. To change fonts:
 
-1. Update the Google Fonts link in `index.html`
+1. Update the Google Fonts link in `technique.html`
 2. Update font variables in `assets/css/style.css`:
 ```css
 :root {
@@ -221,7 +224,7 @@ Replace the placeholder in `assets/images/`:
 The contact form is currently frontend-only. To add backend functionality:
 
 1. Choose a backend service (Formspree, Netlify Forms, EmailJS, etc.)
-2. Update the form action in `index.html`:
+2. Update the form action in `technique.html`:
 ```html
 <form action="YOUR_FORM_ENDPOINT" method="POST">
 ```
